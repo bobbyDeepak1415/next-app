@@ -6,9 +6,9 @@
 
 4.loading component for local and global
 
-3.client and server components
+5.client and server components
  
- server actions
+ 6.server actions
  
  
  
